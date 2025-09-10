@@ -33,9 +33,8 @@ The goal is to connect multiple Local Area Networks (LANs) across a city to form
 <img width="693" height="506" alt="image" src="https://github.com/user-attachments/assets/8ab03fa8-66f9-436d-8e0a-7bfc8b121fdd" />
 
 
-Example:  
-![Network Topology](images/topology.png)
 
----
 
-## 📂 Repository Structure
+
+
+
